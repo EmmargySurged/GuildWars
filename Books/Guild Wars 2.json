@@ -47065,7 +47065,7 @@
 					"rows": [
 						[
 							"Power",
-							"Once per turn, when you deal {@variantrule Strike Damage|GW2} to one or more creatures, you can choose to deal 1 additional damage per 50 Power you currently have."
+							"Once per turn, when you deal {@variantrule Strike Damage|GW2} to one or more creatures, you can deal 1 additional damage per 50 Power you have."
 						],
 						[
 							"Precision",
@@ -47073,19 +47073,19 @@
 						],
 						[
 							"Ferocity",
-							"Once per turn, when you deal {@variantrule Crit|GW2|Critical} {@variantrule Strike Damage|GW2} to one or more creatures, you can choose to deal 1 additional damage per 25 Ferocity you currently have."
+							"Once per turn, when you deal {@variantrule Crit|GW2|Critical} {@variantrule Strike Damage|GW2} to one or more creatures, you can deal 1 additional damage per 25 Ferocity you have."
 						],
 						[
 							"Condition Damage",
-							"Once per turn, when you deal {@variantrule Condition Damage|GW2} to one or more creatures, you can choose to deal 1 additional damage per 50 Condition Damage you currently have."
+							"Once per turn, when you deal {@variantrule Condition Damage|GW2} to one or more creatures, you can deal 1 additional damage per 50 Condition Damage you have."
 						],
 						[
 							"Expertise",
-							"Once per turn, when inflict a {@variantrule Condition|GW2} on one or more creatures, you can extend its duration by 1 round per 100 Expertise you currently have."
+							"Once per turn, when inflict a {@variantrule Condition|GW2} on one or more creatures, you can extend its duration by 1 round per 100 Expertise you have."
 						],
 						[
 							"Toughness",
-							"Once per turn, when you take {@variantrule Strike Damage|GW2} you can reduce the damage taken by 1 for every 50 Toughness you currently have, to a minimum of 1."
+							"Once per turn, when you take {@variantrule Strike Damage|GW2}, you can reduce the damage taken by 1 for every 50 Toughness you have, to a minimum of 1."
 						],
 						[
 							"Vitality",
@@ -47097,7 +47097,7 @@
 						],
 						[
 							"Concentration",
-							"Once per turn, when grant a {@variantrule Boon|GW2} to one or more creatures, you can extend its duration by 1 round per 100 Concentration you currently have."
+							"Once per turn, when grant a {@variantrule Boon|GW2} to one or more creatures, you can extend its duration by 1 round per 100 Concentration you have."
 						]
 					]
 				}
@@ -47582,7 +47582,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Aura|GW2}",
-				"While you are under the effect of this {@variantrule Aura|GW2}, when you take damage, you gain 2 rounds of {@variantrule Might|GW2} and the source of that damage is inflicted with 1 round of {@variantrule Burning|GW2}."
+				"While you are under the effect of this {@variantrule Aura|GW2}, once per turn, when you take damage, you gain 2 rounds of {@variantrule Might|GW2} and the source of that damage is inflicted with 1 round of {@variantrule Burning|GW2}."
 			]
 		},
 		{
@@ -47607,7 +47607,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Aura|GW2}",
-				"While you are under the effect of this {@variantrule Aura|GW2}, you reduce all incoming {@variantrule Strike Damage|GW2} you take by 10% and the source of that damage is inflicted with 1 round of {@variantrule Chilled|GW2}."
+				"While you are under the effect of this {@variantrule Aura|GW2}, one per turn, you can reduce incoming {@variantrule Strike Damage|GW2} by an amount equal to half your level (to a minimum of 1), and the source of that damage is inflicted with 1 round of {@variantrule Chilled|GW2}."
 			]
 		},
 		{
@@ -47713,7 +47713,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Aura|GW2}",
-				"While you are under the effect of this {@variantrule Aura|GW2}, you reduce all incoming {@variantrule Condition Damage|GW2} by 10% and when you take damage you gain 1 round of {@variantrule Resolution|GW2}."
+				"While you are under the effect of this {@variantrule Aura|GW2}, one per turn, you can reduce incoming {@variantrule Condition Damage|GW2} by an amount equal to half your level (to a minimum of 1), and gain 1 round of {@variantrule Resolution|GW2}."
 			]
 		},
 		{
@@ -47721,7 +47721,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Aura|GW2}",
-				"While you are under the effect of this {@variantrule Aura|GW2}, when a ranged attack would hit you, it instead gets reflected back to the attacker. If the attack would hit the attacker, it deals damage as normal; otherwise, it misses."
+				"While you are under the effect of this {@variantrule Aura|GW2}, once per turn, when a ranged attack would hit you, it instead gets reflected back to the attacker. If the attack would hit the attacker, it deals damage as normal; otherwise, it misses."
 			]
 		},
 		{
@@ -47736,7 +47736,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Boon|GW2}",
-				"While you are under the effect of this {@variantrule Boon|GW2}, you gain {@variantrule Attribute|GW2|Power} and {@variantrule Attribute|GW2|Condition Damage} equal to 5 + (your level × 1.25).",
+				"While you are under the effect of this {@variantrule Boon|GW2}, you gain {@variantrule Attribute|GW2|Power} and {@variantrule Attribute|GW2|Condition Damage} equal to 5 + your level.",
 				"Stacks Intensity (Max 25).",
 				"This {@variantrule Boon|GW2} corrupts into 1 round of {@variantrule Weakness|GW2}."
 			]
@@ -47750,11 +47750,19 @@
 			]
 		},
 		{
+			"name": "Multiattack",
+			"source": "GW2",
+			"entries": [
+				"{@variantrule Property|GW2}",
+				"When you use a {@variantrule Skill|GW2} with this {@variantrule Property|GW2}, instead of rolling with {@variantrule Advantage|XPHB} or {@variantrule Disadvantage|XPHB}, you instead gain a +5 bonus to hit when you would have {@variantrule Advantage|XPHB} or a -5 penalty to hit when you would have {@variantrule Disadvantage|XPHB}."
+			]
+		},
+		{
 			"name": "Piercing",
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Property|GW2}",
-				"When you use a skill with this {@variantrule Property|GW2}, the attack roll ignore {@variantrule Cover|XPHB} provided by other creatures and deals half its damage to each hostile creature in the line of the attack."
+				"When you use a {@variantrule Skill|GW2} with this {@variantrule Property|GW2}, the attack roll ignore {@variantrule Cover|XPHB} provided by other creatures and deals half its damage to each hostile creature in the line of the attack, if the attack hit."
 			]
 		},
 		{
@@ -47774,7 +47782,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Skill|GW2}",
-				"A profession skill is a special type of {@variantrule Skill|GW2} that is specific to a certain profession or class."
+				"A Profession Skill is a special type of {@variantrule Skill|GW2} that is specific to a certain profession or class."
 			]
 		},
 		{
@@ -47782,7 +47790,7 @@
 			"source": "GW2",
 			"entries": [
 				"Rule",
-				"Properties are special attributes that modify how a skill functions."
+				"Properties are special attributes that modify how a {@variantrule Skill|GW2} functions."
 			]
 		},
 		{
@@ -47790,7 +47798,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Boon|GW2}",
-				"While you are under the effect of this {@variantrule Boon|GW2}, you reduce all incoming {@variantrule Strike Damage|GW2} by 33%.",
+				"While you are under the effect of this {@variantrule Boon|GW2}, once per turn, you can reduce incoming {@variantrule Strike Damage|GW2} by an amount equal to your level (to a minimum of 1).",
 				"Stacks duration.",
 				"This {@variantrule Boon|GW2} corrupts into 3 stacks of {@variantrule Vulnerability|GW2} for 2 rounds."
 			]
@@ -47809,7 +47817,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Boon|GW2}",
-				"While you are under the effect of this {@variantrule Boon|GW2}, you gain one additional {@variantrule Action|XPHB} on your turn. That {@variantrule Action|XPHB} can be used only to take the {@action Attack|XPHB} (one weapon attack only), {@action Dash|XPHB}, {@action Disengage|XPHB}, {@action Generate Action Points|GW2}, {@action Hide|XPHB}, or {@action Utilize|XPHB} {@variantrule Action|XPHB}.",
+				"While you are under the effect of this {@variantrule Boon|GW2}, you gain 4 addtional {@variantrule Action Pouints|GW2} at the start of each your turns.",
 				"Stacks duration.",
 				"This {@variantrule Boon|GW2} corrupts into 1 round of {@variantrule Slow|GW2}."
 			]
@@ -47863,7 +47871,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Boon|GW2}",
-				"While you are under the effect of this {@variantrule Boon|GW2}, you reduce all incoming {@variantrule Condition Damage|GW2} by 33%.",
+				"While you are under the effect of this {@variantrule Boon|GW2}, once per turn, you can reduce incoming {@variantrule Condition Damage|GW2} by an amount equal to your level (to a minimum of 1).",
 				"Stacks duration.",
 				"This {@variantrule Boon|GW2} corrupts into 3 stacks of {@variantrule Confusion|GW2} for 1 round."
 			]
@@ -47925,7 +47933,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Aura|GW2}",
-				"While you are under the effect of this {@variantrule Aura|GW2}, when you take damage, the source of that damage is {@variantrule Stun|GW2|Stunned} for 1 round if they are within 15 feet of you."
+				"While you are under the effect of this {@variantrule Aura|GW2}, once per turn, when you take damage, the source of that damage is {@variantrule Stun|GW2|Stunned} for 1 round if they are within 15 feet of you."
 			]
 		},
 		{
@@ -47972,7 +47980,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Condition|GW2}",
-				"While you are under the effect of this {@variantrule Condition|GW2}, on your turn, you can take either an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB}, but not both. If you take the {@action Attack|XPHB} action, you can make only one attack regardless of the number of attacks you can normally make. Additionally {@variantrule Skill|GW2|Skills} take an additional 50% {@variantrule Action Points|GW2} to activate.",
+				"While you are under the effect of this {@variantrule Condition|GW2}, you lose 4 {@variantrule Action Pouints|GW2} at the start of each your turns.",
 				"Stacks Duration.",
 				"A creature with a {@variantrule Defiance Bar|GW2} takes 50 defiance bar damage at the start of its turn instead of being affected.",
 				"This {@variantrule Condition|GW2} converts into 1 round of {@variantrule Quickness|GW2}."
@@ -48000,7 +48008,7 @@
 			"entries": [
 				"{@variantrule Boon|GW2}",
 				"While you are under the effect of this {@variantrule Boon|GW2}, you are immune to {@variantrule Control Effect|GW2|Control Effects}, the {@condition Paralyzed|XPHB}, {@condition Petrified|XPHB}, {@condition Prone|XPHB} and {@condition Stunned|XPHB} {@variantrule Condition|XPHB|Conditions} and getting moved against your will.",
-				"Each time you would be affected by one of these effects you instead remove 1 stack of this {@variantrule Boon|GW2}.",
+				"Once per turn, when you would be affected by one of these effects you instead remove 1 stack of this {@variantrule Boon|GW2}.",
 				"Stacks intensity (Max 25).",
 				"This {@variantrule Boon|GW2} corrupts into 1 round of {@variantrule Fear|GW2}."
 			]
@@ -48151,7 +48159,7 @@
 			"source": "GW2",
 			"entries": [
 				"{@variantrule Condition|GW2}",
-				"While you are under the effect of this {@variantrule Condition|GW2}, you take 1% more damage whenever you take damage (minimum 1).",
+				"While you are under the effect of this {@variantrule Condition|GW2}, once per turn, you take 1 additional damage per stack on you.",
 				"Stacks intensity (Max 25).",
 				"This {@variantrule Condition|GW2} converts into 1 round of {@variantrule Protection|GW2}."
 			]

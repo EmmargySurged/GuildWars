@@ -2710,8 +2710,10 @@
 			"source": "GW2VoE",
 			"page": "",
 			"featureType": [
-				"MIT",
-				"GMT"
+				"Minor Trait",
+				"Grandmaster Trait",
+				"Paragon",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -2719,16 +2721,33 @@
 				}
 			],
 			"entries": [
-				"Strike and condition damage dealt to you is reduced for each point of motivation you have."
-			]
+				"Once per turn, when you take damage, you can reduce the damage by 1 for each point of Motivation you have, to a minimum of 1."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Unyielding_Resolve}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Visions of Eternity/Unyielding_Resolve.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Feverish Pulse",
 			"source": "GW2VoE",
 			"page": "",
 			"featureType": [
-				"MAT",
-				"GMT"
+				"Major Trait",
+				"Grandmaster Trait",
+				"Paragon",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -2736,16 +2755,33 @@
 				}
 			],
 			"entries": [
-				"Using a chant reduces the recharge of your other chants and grants boon to affected allies."
-			]
+				"When you activate a Chant, you can attempt to {@variantrule Recharge|GW2} all your other Chants. Each chant also applies 1 round of {@variantrule Alacrity|GW2} to each affected creature when activated."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Feverish_Pulse}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Visions of Eternity/Feverish_Pulse.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Brisk Pacing",
 			"source": "GW2VoE",
 			"page": "",
 			"featureType": [
-				"MAT",
-				"GMT"
+				"Major Trait",
+				"Grandmaster Trait",
+				"Paragon",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -2753,16 +2789,33 @@
 				}
 			],
 			"entries": [
-				"Deal increased damage based on your motivation level."
-			]
+				"Once per turn, when you deal damage to one or more creatures, you can deal 1 additional damage per 1 Motivation you have."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Brisk_Pacing}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Visions of Eternity/Brisk_Pacing.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Enduring Refrain",
 			"source": "GW2VoE",
 			"page": "",
 			"featureType": [
-				"MAT",
-				"GMT"
+				"Major Trait",
+				"Grandmaster Trait",
+				"Paragon",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -2770,8 +2823,26 @@
 				}
 			],
 			"entries": [
-				"Refrain effects of chants are stronger. Gain additional motivation when you activate a chant."
-			]
+				"When you activate a Chant gain 1 additional Motivation.",
+				"{@optfeature Chant of Action|GW2VoeE} grants 1 additional stack of {@variantrule Might|GW2} on each of its effects.",
+				"{@optfeature Chant of Recuperation|GW2VoeE} restores additional {@variantrule Hit Points|XPHB} equal to your Class Ability Modifier.",
+				"The {@variantrule Boon|GW2|Boons} applied by {@optfeature Chant of Freedom|GW2VoeE} have their duration increased by 1 round."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Enduring_Refrain}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Visions of Eternity/Enduring_Refrain.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Chant of Action",
@@ -2809,7 +2880,7 @@
 			],
 			"fluff": {
 				"entries": [
-					"{@link https://wiki.guildwars2.com/wiki/Chant of Action}"
+					"{@link https://wiki.guildwars2.com/wiki/Chant_of_Action}"
 				],
 				"images": [
 					{
@@ -2828,48 +2899,100 @@
 			"source": "GW2VoE",
 			"page": "",
 			"featureType": [
-				"PS"
+				"Profession Skill",
+				"Warrior",
+				"Paragon",
+				"Chant",
+				"Refrain"
 			],
 			"prerequisite": [
 				{
-					"other": "F3 Skill (Chant)"
+					"other": "Level 5 Paragon"
 				}
 			],
 			"entries": [
-				"{@b Casting Time:} ¼",
-				"{@b Recharge:} 15",
-				"{@b Range:} ",
-				"{@b Target:} Area",
-				"{@b Duration:} ",
-				"{@b Properties:} Burst, Chant, Grants Barrier",
-				"{@b Description:} {@b Burst. Chant.} Grants barrier to allies in an area around you.",
-				"{@b Effect:} {@b Refrain.} After activation, continually pulses healing to allies while removing motivation stacks every interval. This effect lasts until you run out of motivation stacks or another chant is activated. Gain increased effects depending on motivation stacks.",
-				"{@b Scaling:} "
-			]
+				"{@b Casting Time:} 1 {@variantrule Action Points|GW2|AP}",
+				"{@b Cost:} 10 Adrenaline",
+				"{@b Recharge:} {@recharge 3}",
+				"{@b Range:} Self",
+				"{@b Target:} 20-foot emanation",
+				"{@b Duration:} 1 round",
+				"{@b Properties:} Burst, Chant",
+				"{@b Description:} Chant: Grants barrier to allies in an area around you. Refrain: After activation, continually pulses healing to allies while removing motivation stacks every interval. This effect lasts until you run out of motivation stacks or another chant is activated. Gain increased effects depending on motivation stacks: ",
+				"{@b Chant Effect:} Choose up to five creatures of your choice within the area that can hear you. Each creature gains {@variantrule Barrier|GW2} equal to {@dice 2d10} + your Class Ability Modifier and gains 1 round of {@variantrule Vigor|GW2}.",
+				"{@b Chant Scaling:} The {@variantrule Barrier|GW2} increases when you reach levels 5 ({@dice 3d10}), 11 ({@dice 4d10}), and 17 ({@dice 5d10}).",
+				"{@b Refrain Effect (1-3 Motivation):} Spend 2 Motivation to restore {@variantrule Hit Points|XPHB} equal to {@dice 1d4}  + your Class Ability Modifier on up to five creatures of your choice within range that can hear you.",
+				"{@b Refrain Scaling (1-3 Motivation):} The healing increases when you reach levels 5 ({@dice 2d4}), 11 ({@dice 3d4}), and 17 ({@dice 4d4}).",
+				"{@b Refrain Effect (4-6 Motivation):} Spend 2 Motivation to restore {@variantrule Hit Points|XPHB} equal to {@dice 1d6}  + your Class Ability Modifier on up to five creatures of your choice within range that can hear you.",
+				"{@b Refrain Scaling (4-6 Motivation):} The healing increases when you reach levels 5 ({@dice 2d6}), 11 ({@dice 3d6}), and 17 ({@dice 4d6}).",
+				"{@b Refrain Effect (7-10 Motivation):} Spend 3 Motivation to restore {@variantrule Hit Points|XPHB} equal to {@dice 1d10}  + your Class Ability Modifier and grant 1 round of {@variantrule Regeneration|GW2}, on up to five creatures of your choice within range that can hear you.",
+				"{@b Refrain Scaling (7-10 Motivation):} The healing increases when you reach levels 5 ({@dice 2d10}), 11 ({@dice 3d10}), and 17 ({@dice 4d10})."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Chant_of_Recuperation}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Visions of Eternity/Chant_of_Recuperation.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Chant of Freedom",
 			"source": "GW2VoE",
 			"page": "",
 			"featureType": [
-				"PS"
+				"Profession Skill",
+				"Warrior",
+				"Paragon",
+				"Chant",
+				"Refrain"
 			],
 			"prerequisite": [
 				{
-					"other": "F4 Skill (Chant)"
+					"other": "Level 10 Paragon"
 				}
 			],
 			"entries": [
-				"{@b Casting Time:} ¼",
-				"{@b Recharge:} 25",
-				"{@b Range:} ",
-				"{@b Target:} Area",
-				"{@b Duration:} ",
-				"{@b Properties:} Burst, Chant, Breaks Stun",
-				"{@b Description:} {@b Burst. Chant.} Breaks stun from allies in an area around you.",
-				"{@b Effect:} {@b Refrain.} After activation, continually grants swiftness to allies while removing motivation stacks every interval. This effect lasts until you run out of motivation stacks or another chant is activated. Gain increased effects depending on motivation stacks.",
-				"{@b Scaling:} "
-			]
+				"{@b Casting Time:} 1 {@variantrule Action Points|GW2|AP}",
+				"{@b Cost:} 10 Adrenaline",
+				"{@b Recharge:} {@recharge 4}",
+				"{@b Range:} Self",
+				"{@b Target:} 20-foot emanation",
+				"{@b Duration:} 1 round",
+				"{@b Properties:} Burst, Chant, {@variantrule Stun Break|GW2}",
+				"{@b Description:} Chant: Breaks stun from allies in an area around you. Refrain: When activated, continually applies swiftness to allies while removing motivation stacks every interval. This effect lasts until you run out of motivation stacks or another chant is activated. Gains increased effects depending on motivation stacks: ",
+				"{@b Chant Effect:} Choose up to five creatures of your choice within the area that can hear you. Each creature gains 2 stacks of {@variantrule Stability|GW2} for 1 round, and {@variantrule Stun Break|GW2|Stun Breaks}.",
+				"{@b Chant Scaling:} The number of {@variantrule Stability|GW2} stacks increase when you reach levels 5 (3 stacks), 11 (4 stacks), and 17 (5 stacks).",
+				"{@b Refrain Effect (1-3 Motivation):} Spend 1 Motivation to apply 1 round of {@variantrule Swiftness|GW2} on up to five creatures of your choice within range that can hear you.",
+				"{@b Refrain Scaling (1-3 Motivation):} The range increases when you reach levels 5 (25-foot emanation), 11 (30-foot emanation), and 17 (35-foot emanation).",
+				"{@b Refrain Effect (4-6 Motivation):} Spend 2 Motivation to apply 1 round of {@variantrule Swiftness|GW2}, and 1 round of {@variantrule Resolution|GW2} on up to five creatures of your choice within range that can hear you.",
+				"{@b Refrain Scaling (4-6 Motivation):} The range increases when you reach levels 5 (25-foot emanation), 11 (30-foot emanation), and 17 (35-foot emanation).",
+				"{@b Refrain Effect (7-10 Motivation):} Spend 3 Motivation to apply 1 round of {@variantrule Swiftness|GW2}, 1 round of {@variantrule Resolution|GW2}, and 1 round of {@variantrule Protection|GW2} on up to five creatures of your choice within range that can hear you.",
+				"{@b Refrain Scaling (7-10 Motivation):} The range increases when you reach levels 5 (25-foot emanation), 11 (30-foot emanation), and 17 (35-foot emanation)."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Chant_of_Freedom}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Visions of Eternity/Chant_of_Freedom.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "\"We Shall Return!\"",

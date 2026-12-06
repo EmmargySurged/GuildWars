@@ -26887,13 +26887,9 @@
 			"page": "",
 			"featureType": [
 				"Adept Trait",
-				"Blindness",
 				"Major Trait",
 				"Shadow Arts",
-				"Steal",
-				"Stealth Attack",
-				"Thief",
-				"Weakness"
+				"Thief"
 			],
 			"prerequisite": [
 				{
@@ -27915,7 +27911,7 @@
 					}
 				]
 			}
-		},
+ 		},
 		{
 			"name": "Potent Poison",
 			"source": "GW2",
@@ -33503,16 +33499,33 @@
 			"page": "",
 			"featureType": [
 				"Minor Trait",
-				"Adept Trait"
+				"Adept Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
-					"other": "Access to the Strength Trait Line."
+					"other": "Warrior"
 				}
 			],
 			"entries": [
-				"Damage foes at the end of a dodge roll."
-			]
+				"At the end of your {@variantrule Evade|GW2}, each creature within 5 feet of you must make a Strength Saving Throw. On a failed save, a creature takes {@damage 2d6} bludgeoning damage. On a successfull save, a creature takes half as much damage. You gain 2 stacks of {@variantrule Might|GW2} for 1 round, per creature that failed the save.",
+				"{@b Scaling:} The damage increases when you reach levels 5 ({@damage 3d6}), 11 ({@damage 4d6}), and 17 ({@damage 5d6})."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Reckless_Dodge}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Reckless_Dodge.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Brave Stride",
@@ -33520,7 +33533,8 @@
 			"page": "",
 			"featureType": [
 				"Master Trait",
-				"Adept Trait"
+				"Adept Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33528,8 +33542,23 @@
 				}
 			],
 			"entries": [
-				"Movement skills grant boons and adrenaline when used."
-			]
+				"When activating a Movement {@variantrule Skill|GW2}, you gain 1 round of {@variantrule Stability|GW2} and gain 5 Adrenaline."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Brave_Stride}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Death_from_Above.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Restorative Strength",
@@ -33537,7 +33566,8 @@
 			"page": "",
 			"featureType": [
 				"Master Trait",
-				"Adept Trait"
+				"Adept Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33545,8 +33575,23 @@
 				}
 			],
 			"entries": [
-				"Using a heal skill grants might."
-			]
+				"When activating a {@variantrule Healing Skill|GW2}, you gain 5 stacks of {@variantrule Might|GW2} for 1 round, and 1 round of {@variantrule Resistance|GW2}."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Restorative_Strength}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Restorative_Strength.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Peak Performance",
@@ -33554,7 +33599,8 @@
 			"page": "",
 			"featureType": [
 				"Master Trait",
-				"Adept Trait"
+				"Adept Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33562,8 +33608,23 @@
 				}
 			],
 			"entries": [
-				"Deal increased strike damage. Physical skills further increase all outgoing strike damage for a period of time."
-			]
+				"One per turn, when you deal {@variantrule Strike Damage|GW2} to one ore more creatures, you can deal addtional damage equal to half your Warrior level. If you activated a Physical {@variantrule Skill|GW2} this round, you can double the additional damage."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Peak_Performance}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Peak_Performance.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Building Momentum",
@@ -33571,16 +33632,32 @@
 			"page": "",
 			"featureType": [
 				"Minor Trait",
-				"Master Trait"
+				"Master Trait",
+				"Warior"
 			],
 			"prerequisite": [
 				{
-					"other": "{@optfeature Brave Stride|GW2} or {@optfeature Restorative Might|GW2} or {@optfeature Peak Performance|GW2}"
+					"other": "{@optfeature Brave Stride|GW2} or {@optfeature Restorative Strength|GW2} or {@optfeature Peak Performance|GW2}"
 				}
 			],
 			"entries": [
-				"Burst skills restore endurance on hit."
-			]
+				"When you activate a Burst {@variantrule Skill|GW2}, you regain 15 {@variantrule Endurance|GW2}."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Building_Momentum}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Building_Momentum.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Body Blow",
@@ -33588,7 +33665,8 @@
 			"page": "",
 			"featureType": [
 				"Major Trait",
-				"Master Trait"
+				"Master Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33596,8 +33674,23 @@
 				}
 			],
 			"entries": [
-				"Stuns, dazes, knockbacks, pulls, pushes, and launches inflict vulnerability and weakness."
-			]
+				"When you {@variantrule Disable|GW2} one or more creatures, you can also inflict 1 round of {@variantrule Weakness|GW2} and 6 stacks of {@variantrule Vulnerability|GW2} for 1 round."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Body_Blow}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Body_Blow.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Forceful Greatsword",
@@ -33605,7 +33698,8 @@
 			"page": "",
 			"featureType": [
 				"Major Trait",
-				"Master Trait"
+				"Master Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33613,8 +33707,25 @@
 				}
 			],
 			"entries": [
-				"Gain power and a chance to gain might on critical strike. Double these bonuses while wielding a greatsword or underwater spear. Greatsword and underwater spear skills recharge faster."
-			]
+				"You gain a bonus to your {@variantrule Attribute|GW2|Power}. The bonus equals 6 times your Warrior level. This bonus is doubled while wielding a {@item Greatsword|XPHB} or {@item Spear|XPHB|Spear (Aquatic)}.",
+				"When you {@variantrule Crit|GW2} you have a {@chance 50} to gain 1 stack of {@variantrule Might|GW2} for 1 round. This chance increases to {@chance 100} while wielding a {@item Greatsword|XPHB} or {@item Spear|XPHB|Spear (Aquatic)}.",
+				"Increase the {@variantrule Recharge Range|GW2} by 1 for your {@item Greatsword|XPHB} and {@item Spear|XPHB|Spear (Aquatic)} {@variantrule Weapon Skill|GW2|Weapon Skills}."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Forceful_Greatsword}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Forceful_Greatsword.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Great Fortitude",
@@ -33622,7 +33733,8 @@
 			"page": "",
 			"featureType": [
 				"Major Trait",
-				"Master Trait"
+				"Master Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33630,8 +33742,23 @@
 				}
 			],
 			"entries": [
-				"Gain vitality and ferocity based on a percentage of your power."
-			]
+				"For every 10 points of {@variantrule Attribute|GW2|Power} you have, you gain 1 point of both {@variantrule Attribute|GW2|Ferocity} and {@variantrule Attribute|GW2|Vitality}."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Great_Fortitude}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Great_Fortitude.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Pinnacle of Strength",
@@ -33639,7 +33766,8 @@
 			"page": "",
 			"featureType": [
 				"Minor Trait",
-				"Grandmaster Trait"
+				"Grandmaster Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33647,8 +33775,24 @@
 				}
 			],
 			"entries": [
-				"Might applied to you grants more power. Your critical-hit chance is increased."
-			]
+				"Your {@variantrule Critical Range|GW2} increases by 1.",
+				"{@variantrule Might|GW2} grants you 10 additional {@variantrule Attribute|GW2|Power} per stack."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Pinnacle_of_Strength}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Stick_and_Move.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Berserker's Power",
@@ -33656,7 +33800,8 @@
 			"page": "",
 			"featureType": [
 				"Master Trait",
-				"Grandmaster Trait"
+				"Grandmaster Trait",
+				"Warrior"
 			],
 			"prerequisite": [
 				{
@@ -33664,8 +33809,23 @@
 				}
 			],
 			"entries": [
-				"Gain increased strike damage when you use a burst skill. This damage increase is based on your adrenaline."
-			]
+				"For 3 rounds, once per turn, after you activate a Burst {@variantrule Skill|GW2}, when you deal {@variantrule Strike Damage|GW2} to one or more creatures, you can deal addtional damage equal to half the amount of Adrenaline spent."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Berserker's_Power}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Berserker's_Power.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Might Makes Right",

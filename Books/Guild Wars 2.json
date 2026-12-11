@@ -24952,6 +24952,277 @@
 	],
 	"optionalfeature": [
 		{
+			"name": "Arboreal Form: Stage 1",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Form"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 1 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"Your creature type becomes Plant in addition to any other creature types you have.",
+				"You can call upon Arboreal Spirits to aid you. As a {@variantrule Bonus Action|XPHB} you can conjure spectral vines around a Large or smaller creature you can see within 60 feet of you. The creature is {@condition Restrained|XPHB}. At the end of each of its turns it can make a Strength {@variantrule Saving Throw|XPHB} (DC = 8 + your Transformation Stage + your Constitution Modifier + your {@table Proficiency Bonus|XPHB}) to end the Condition. You can use this Boon a number of times equal to your {@table Proficiency Bonus|XPHB}, and you regain all expended uses when you finish a Long Rest."
+			]
+		},
+		{
+			"name": "Arboreal Form: Stage 2",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Form"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 2 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"The aid of the Spirits becomes more powerful. When conjuring the vines choose one of the following modifiers to apply to that use of the Boon:",
+				{
+					"type": "list",
+					"items": [
+						"{@b Increased Range.} Increase the range by 60 feet.",
+						"{@b More Targets.} Increase the number of creatures you can target by 1.",
+						"{@b Difficulty.} Increase the DC by 2.",
+						"{@b Thorns.} At the start of each of its turns, a {@condition Restrained|XPHB} target takes {@damage 2d4} Piercing damage.",
+						"{@b Size.} Increase the maximum size category by 1 stage."
+					]
+				},
+				"Additionally, you now regain 1 use of this Boon when you finish a {@variantrule Short Rest|XPHB}."
+			]
+		},
+		{
+			"name": "Arboreal Form: Stage 3",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Form"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 3 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"The Spirits grant more of their power. You can now choose up to 2 modifiers, which can be the same one.",
+				"Additionally, you now regain half of your uses of this Boon when you finish a {@variantrule Short Rest|XPHB}."
+			]
+		},
+		{
+			"name": "Arboreal Form: Stage 4",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Form"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 4 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"You have fully embraced the Arboreal. You can now choose up to 5 modifier, the Size modifier can only be chosen up to twice per one use of this Boon.",
+				"You now regain all your uses of this Boon when you finish a {@variantrule Short Rest|XPHB}."
+			]
+		},
+		{
+			"name": "Blessing of the Treemother: Stage 1",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 1 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"You have embraced the Treemother, parent to all Treants and Trees of all shape and sizes. You gain {@variantrule Resistance|XPHB} to Bludgeoning or Piercing damage (your choice)."
+			]
+		},
+		{
+			"name": "Blessing of the Treemother: Stage 2",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 2 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"You gain a portion of the resilience of the Treemother. You gain {@variantrule Resistance|XPHB} to Bludgeoning or Piercing damage (your choice)."
+			]
+		},
+		{
+			"name": "Blessing of the Treemother: Stage 3",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 3 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"You take one the statue of the mighty children of the Treemother. Your {@table Creature Size and Space|XPHB|Size} increases by 1 stage, and your {@variantrule Reach|XPHB} increases by 5 feet."
+			]
+		},
+		{
+			"name": "Blessing of the Treemother: Stage 4",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 4 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"You fully embrace the Blessing granted to you by the Treemother. You now deal double damage to objects and structures.", 
+				"Additionally, once per day, you can call upon the aid of the Treemother. As a {@action Magic|XPHB} you can animate up to 4 trees you can see within 120 feet of you. Each tree uses the {@creature Treant|XMM} stat block, except it has Intelligence and Charisma scores of 1, it can't speak, and it lacks the Animate Trees action. The tree takes its turn immediately after you on the same Initiative count, and it obeys your verbal commands. A tree remains animate for 1 day or until it dies, you dies or it is more than 300 feet away from you. The tree then takes root if possible."
+			]
+		},
+		{
+			"name": "Infusing of the Shambling Mound: Stage 1",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 1 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"A Shambling Mound has infused you with some of its vile essence. Once per turn, when you deal damage to one or more creatures, you can deal additional lightning damage equal to your {@table Proficiency Bonus|XPHB}."
+			]
+		},
+		{
+			"name": "Infusing of the Shambling Mound: Stage 2",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 2 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"Infused with vile magics your eyesight becomes supernaturally good. You gain {@sense Blindsight} with a range of 30 feet. If you already have {@sense Blindsight} increase its range by 30 feet instead."
+			]
+		},
+		{
+			"name": "Infusing of the Shambling Mound: Stage 3",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 3 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"A roiling ocean of magic protects you from elemental harm. You gain {@variantrule Resistance|XPHB} to Cold and Fire damage."
+			]
+		},
+		{
+			"name": "Infusing of the Shambling Mound: Stage 4",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Treemother"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 4 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"Lightning infuses your very essence. Whenever you would take lightning damage, you instead regain a number of {@variantrule Hit Points|XPHB} equal to the damage you would have taken."
+			]
+		},
+		{
+			"name": "Arboreal Flaw: Stage 1",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Flaw"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 1 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"Your skin slowly turns to bark or a similar material, making you more flammable. You have {@variantrule Vulnerability|XPHB} to Fire damage."
+			]
+		},
+		{
+			"name": "Arboreal Flaw: Stage 2",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Flaw"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 2 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"Your veins an sinews are slowly being replaced by capillaries and wood. Your {@variantrule Speed|XPHB} is reduced by 5 feet."
+			]
+		},
+		{
+			"name": "Arboreal Flaw: Stage 3",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Flaw"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 3 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"You joints become more and more stiff. You have {@variantrule Disadvantage|XPHB} on Dexterity {@variantrule Saving Throw|XPHB|Saving Throws}."
+			]
+		},
+		{
+			"name": "Arboreal Flaw: Stage 4",
+			"source": "GW2",
+			"page": "",
+			"featureType": [
+				"Arboreal; Transformation Flaw"
+			],
+			"prerequisite": [
+				{
+					"other": "Stage 4 of the {@charoption Arboreal Spirit Infused|GW2|Arboreal Spirit Infused Transformation}"
+				}
+			],
+			"entries": [
+				"The last vestiges of your original body have been replaced by plant material. Your {@variantrule Speed|XPHB} is reduced by an additional 5 feet, and you have {@variantrule Vulnerability|XPHB} to Slashing damage."
+			]
+		},
+		{
 			"name": "Discharge Lightning",
 			"source": "GW2",
 			"page": "",
@@ -47183,7 +47454,7 @@
 	],
 	"charoption": [
 		{
-			"name": "Arboreal Spirit",
+			"name": "Arboreal Spirit Infused",
 			"source": "GW2",
 			"page": "",
 			"optionType": [
@@ -47196,29 +47467,29 @@
 						{
 							"type": "inset",
 							"entries": [
-								"{@i The creaking of wood, the breaking of branches, the rusteling of leaves, these are the sound an adventurere heares before being confronted by a guardian of the forest, a Treant.}",
-								"{@i Children laugh. Wyrmlings gurgle in happinies. An Ancient Copper Dragon's lair is a place of safety for all the lost and parentless young of the world.}"
+								"{@i The creaking of wood, the breaking of branches, the rustling of leaves, these are the sounds a logger hears before being confronted by a guardian of the forest, a Treant.}",
+								"{@i Vines constricting. A terrifying maw opening. Lightning coursing through it veins. A Shambling Mound, animated by lightning and foul magics, threatens a hamlet.}"
 							]
 						},
-						"Dragon Touched are individuals who have been marked by the influence of dragons. Able to gain many of the benefits of dragon magic, they can breath elemental energy, attack with claws and tails, and even sprout wings to fly. The Draconic influence is a powerful one, and many Dragon Touched are revered as heroes, while others are feared as monsters.",
+						"Arboreal Spirits were once commonplace, but with the advent of civilization and industry, their numbers have dwindled significantly. Now they fiercely defend their homes, sometimes even bestowing their considerable power upon mortals, willing or not. They are then compelled to protect and serve the many plants of their plane.",
 						{
 							"type": "entries",
-							"name": "Becoming a Dragon Touched",
+							"name": "Becoming an Arboreal Spirit Infused",
 							"entries": [
-								"Every Dragon Touched has a dragon ancestor, and the influence of that ancestor is what grants them their powers. Some are born with this influence, while others gain it through a traumatic event or a pact with a dragon. The exact nature of the influence can vary greatly, and can manifest in different ways depending on the individual.",
+								"An Arboreal Spirit Infusion usually happens very slowly, like a seed growing into a mighty tree. A child might have had a strong connection to the plants around them, before they eventually find themselves exhibiting strange traits in early adulthood. For them it feels like a calling, if they choose to refuse or accept the calling is up to them, but once the transformation has started, it is difficult to turn back, like deep roots, cracking the stones above them.",
 								"Once you've established your origin, consider your character's motivations regarding their Transformation. As their power grows and manifests, they may feel they have lost what makes them fundamentally themselves. Perhaps they decide to take revenge on the entity responsible for their Transformation, or perhaps they perceive their mutation as a gift.",
 								{
 									"type": "inset",
-									"name": "Reversing Dragon Touched Traits",
+									"name": "Reversing Arboreal Spirit Infused Traits",
 									"entries": [
-										"Once the character reaches Stage 1 of the Dragon Touched Transformation, the Boons and Flaws they've received cannot be removed by normal or even typical magical means. Some magic might slow or halt the mutations that the character endures, but magic on the level of the {@spell Wish|XPHB} spell is needed to completely remove the Transformation and its Boons and Flaws."
+										"Once the character reaches Stage 1 of the Arboreal Spirit Infused Transformation, the Boons and Flaws they've received cannot be removed by normal or even typical magical means. Some magic might slow or halt the mutations that the character endures, but magic on the level of the {@spell Wish|XPHB} spell is needed to completely remove the Transformation and its Boons and Flaws."
 									]
 								}
 							]
 						},
 						{
 							"type": "entries",
-							"name": "Dragon Touched Stages",
+							"name": "Arboreal Spirit Infused Stages",
 							"entries": [
 								"At each stage of this Transformation, follow the instructions provided for that stage.",
 								{
@@ -47229,82 +47500,78 @@
 										{
 											"type": "list",
 											"items": [
-												"Become exposed to draconic magic or energy",
-												"Rest in a dragon's lair or near a dragon's corpse",
-												"Ask a dragon to guide you to your next stage of the Transformation and complete a task for them",
-												"Consume the heart of a dragon or a draconic creature"
+												"Complete a Quest for a Arboreal Spirit, like a Treant, or a Shambling Mound.",
+												"Meditate in an Arboreal sanctuary, and gain a profound insight. Sanctuaries might be groves tended to by Dryads, or hidden Mushroom colonies, inhabitant by Myconids.",
+												"Slay an enemy of the Arboreal, like a Black Dragon, or a Green Hag.",
+												"Temporarily transform into a plant of any kind."
 											]
 										}
 									]
 								},
 								{
 									"type": "entries",
-									"name": "Dragon Touched Stage 1",
+									"name": "Arboreal Spirit Infused Stage 1",
 									"entries": [
-										"When you initially undergo the Dragon Touched Transformation, you gain the Draconic Form Boon and other Stage 1 Boon of your choice. You also gain the Stage 1 Flaw.",
+										"When you initially undergo the Arboreal Spirit Infused Transformation, you gain the Arboreal Form: Stage 1 Boon and other Stage 1 Boon of your choice. You also gain the Stage 1 Flaw.",
 										{
 											"type": "list",
 											"columns": 3,
 											"items": [
-												"{@optfeature Draconic Form|GW2}",
-												"{@optfeature Draconic Magic: Stage 1|GW2}",
-												"{@optfeature Draconic Might: Stage 1|GW2}",
-												"{@optfeature Draconic Toughness: Stage 1|GW2}",
-												"{@optfeature Draconic Flaw: Stage 1|GW2}"
+												"{@optfeature Arboreal Form: Stage 1|GW2}",
+												"{@optfeature Blessing of the Treemother: Stage 1|GW2}",
+												"{@optfeature Infusing of the Shambling Mound: Stage 1|GW2}",
+												"{@optfeature Arboreal Flaw: Stage 1|GW2}"
 											]
 										}
 									]
 								},
 								{
 									"type": "entries",
-									"name": "Dragon Touched Stage 2",
+									"name": "Arboreal Spirit Infused Stage 2",
 									"entries": [
-										"When you reach Stage 2 of the Dragon Touched Transformation, you gain the Draconic Flight Boon and other Stage 2 Boon of your choice. You also gain the Stage 2 Flaw.",
+										"When you reach Stage 2 of the Arboreal Spirit Infused Transformation, you gain the Arboreal Form: Stage 2 Boon and other Stage 2 Boon of your choice. You also gain the Stage 2 Flaw.",
 										{
 											"type": "list",
 											"columns": 3,
 											"items": [
-												"{@optfeature Draconic Flight|GW2}",
-												"{@optfeature Draconic Magic: Stage 2|GW2}",
-												"{@optfeature Draconic Might: Stage 2|GW2}",
-												"{@optfeature Draconic Toughness: Stage 2|GW2}",
-												"{@optfeature Draconic Flaw: Stage 2|GW2}"
+												"{@optfeature Arboreal Form: Stage 2|GW2}",
+												"{@optfeature Blessing of the Treemother: Stage 2|GW2}",
+												"{@optfeature Infusing of the Shambling Mound: Stage 2|GW2}",
+												"{@optfeature Arboreal Flaw: Stage 2|GW2}"
 											]
 										}
 									]
 								},
 								{
 									"type": "entries",
-									"name": "Dragon Touched Stage 3",
+									"name": "Arboreal Spirit Infused Stage 3",
 									"entries": [
-										"When you reach Stage 3 of the Dragon Touched Transformation, you gain the Draconic Sight Boon and other Stage 3 Boon of your choice. You also gain the Stage 3 Flaw.",
+										"When you reach Stage 3 of the Arboreal Spirit Infused Transformation, you gain the Arboreal Form: Stage 3 Boon and other Stage 3 Boon of your choice. You also gain the Stage 3 Flaw.",
 										{
 											"type": "list",
 											"columns": 3,
 											"items": [
-												"{@optfeature Draconic Sight|GW2}",
-												"{@optfeature Draconic Magic: Stage 3|GW2}",
-												"{@optfeature Draconic Might: Stage 3|GW2}",
-												"{@optfeature Draconic Toughness: Stage 3|GW2}",
-												"{@optfeature Draconic Flaw: Stage 3|GW2}"
+												"{@optfeature Arboreal Form: Stage 3|GW2}",
+												"{@optfeature Blessing of the Treemother: Stage 3|GW2}",
+												"{@optfeature Infusing of the Shambling Mound: Stage 3|GW2}",
+												"{@optfeature Arboreal Flaw: Stage 3|GW2}"
 											]
 										}
 									]
 								},
 								{
 									"type": "entries",
-									"name": "Dragon Touched Stage 4",
+									"name": "Arboreal Spirit Infused Stage 4",
 									"entries": [
-										"When you reach Stage 4 of the Dragon Touched Transformation, you gain the Draconic Speed Boon and other Stage 4 Boon of your choice. You also gain the Stage 4 Flaw.",
+										"When you reach Stage 4 of the Arboreal Spirit Infused Transformation, you gain the Arboreal Form: Stage 4 Boon and other Stage 4 Boon of your choice. You also gain the Stage 4 Flaw.",
 										{
 											"type": "list",
 											"columns": 3,
 											"items": [
-												"{@optfeature Draconic Speed|GW2}",
-												"{@optfeature Draconic Magic: Stage 4|GW2}",
-												"{@optfeature Draconic Might: Stage 4|GW2}",
-												"{@optfeature Draconic Toughness: Stage 4|GW2}",
-												"{@optfeature Draconic Flaw: Stage 4|GW2}"
+												"{@optfeature Arboreal Form: Stage 4|GW2}",
+												"{@optfeature Blessing of the Treemother: Stage 4|GW2}",
+												"{@optfeature Infusing of the Shambling Mound: Stage 4|GW2}",
+												"{@optfeature Arboreal Flaw: Stage 4|GW2}"
 											]
 										}
 									]

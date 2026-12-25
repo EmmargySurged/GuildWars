@@ -1784,6 +1784,131 @@
                                         "As you step closer the the Vizier he finishes his incantation. The world around you vanishes in a blur of colors and screams. The last thing you can make out is a Mursaat gently gliding into the centre of the arena, and with a wave of their hand, draining the life force out of a group of White Mantle soldiers and villagers. Their faces turn gaunt, all color and moisture drained, before they collapse where they stand, their accusing eyes finding yours. What once was a haven, full of life and laughter, you know, will be turned in the largest mass grave on Tyria.",
                                         "Before your eyes can adjust to your new environment you already feel yourself falling. With a loud splash you hit the surface of a body of water, and in your panic you start gasping for air, swallowing fresh water. With a few quick strokes you right yourself, and swim to the surface above you. As you wipe the moisture from your eyes you find yourself in decent sized river. Obviously flustered by the mishap, Khilbron gasps: \"Must have missed the target in all the excitement. Quick lets find Old Joness, and get out of this godforsaken jungle!\""
                                     ]
+                                },
+                                "{@creature Shining Blade Ranger|GWP|Old Joness} can be found half a days march down river. She is waiting for them to take off, having been informed by {@creature Livia|GWP} that something went horribly wrong. Once the characters arrive she grimly explains to them their journey, before setting off, and only then, asking what, exactly, happened.",
+                                {
+                                    "type": "entries",
+                                    "name": "River Rules",
+                                    "id": "GWP7j2",
+                                    "entries": [
+                                        "During their journey along the Ullen River the following rules apply:",
+                                        {
+                                            "type": "entries",
+                                            "name": "Wild Magic Area",
+                                            "entries": [
+                                                "Quickly after leaving the pier the characters enter a zone of wild magic. Whenever a creature casts a levelled spell they must roll a {@dice d20}. If they roll at or below the level of the spell, they must then roll on the {@table Wild Magic Surge|phb} table."
+                                            ]
+                                        },
+                                        {
+                                            "type": "entries",
+                                            "name": "Boat Steering",
+                                            "entries": [
+                                                "{@creature Shining Blade Ranger|GWP|Old Joness} cannot operate the boat by herself, the characters need to help her.",
+                                                {
+                                                    "type": "list",
+                                                    "items": [
+                                                        "{@b Steering.} A character standing at the helm can take an {@variantrule Action|XPHB} to steer the ship. The ship's orientation can be changed a maximum of 45° by steering per round. A character can also attempt to use a {@variantrule Bonus Action|XPHB} to steer, in which case they must succeed on a {@dc 15} Wisdom ({@skill Survival}) check, or fail.",
+                                                        "{@b Rowing.} Up to four characters can each sit down next to one of the rudders and take an {@variantrule Action|XPHB} to accelerate, decelerate, and/or help steer the ship. For every two characters accelerating/decelerating the ship, its {@variantrule Speed|XPHB} increases/decreases by 5 feet. If only one side of the rudders is used to accelerate/decelerate, the ship's orientation changes 45° towards the opposite/same side. If both sides are used, one to accelerate the other to decelerate, the ship's orientation changes 90° towards the decelerating side. A character can also attempt to use a {@variantrule Bonus Action|XPHB} to steer, in which case they must succeed on a {@dc 15} Strength ({@skill Athletics}) check, or fail.",
+                                                        "{@b Ballista.} A character standing at the bow of the ship can operate the ballista standing there. As an {@variantrule Action|XPHB} a character can load, aim, and fire the ballista. Bolts are right next to it. The ballista has a +10 to hit, and deal {@damage 10d10} piercing damage on a hit. The ballista can only attack in a 150 foot cone in front of it, and cannot be turned more than 90° to either side.",
+                                                        "{@b Parachute?} Inside the barrel in the middle of the ship is a parachute, enchanted to help the ship glide down the many waterfalls of the Ullen River. To deploy it a creature must take an {@variantrule Action|XPHB}, while the ship is in free fall. It then descends gently at a rate of 60 feet per round. Repacking the parachute takes 1 minute.",
+                                                        "{@b Resolving.} Each character takes whatever {@variantrule Action|XPHB} they want to take on the boat, Ballista and Parachute, resolve immediately, while the other three resolve at the end of the round: 1st - Increase/Reduce the boat's speed by 5 feet towards the speed of the current. 2nd - Add any rowing modifiers to the speed. 3rd - Move the boat according to the speed, turning according to Steering and Rowing.",
+                                                        "{@b Boat Health.} The boat has 200 {@variantrule Hit Points|XPHB}, an {@variantrule Armor Class|XPHB} of 15, a {@variantrule Damage Threshold|XPHB} of 10, {@variantrule Immunity|XPHB} to Psychic and Poison damage, and all conditions except {@condition Burning|GW}. It has {@variantrule Resistance|XPHB} to Piercing damage and {@variantrule Vulnerability|XPHB} to Fire damage.",
+                                                        "{@b Mishaps.} If the boat takes damage from a single source equal to or greater 20 a mishap occurs. Roll a {@dice d20} to determine the mishap: 1: The boat wildly spins out of control, capsizing. Righting the boat takes at least an hour. 2-5: The helm breaks, the Steering action cannot be taken until it is repaired ({@dc 15} Dex). 6-10: {@dice 1d2} rudder break, the Rowing action is limited until it is repaired ({@dc 15} Str). 11-15: The ballista breaks, cannot be used until it is repaired ({@dc 15} Int). 16-20: The boat runs ashore, reduce its speed by 15 feet this round."
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "entries",
+                                    "name": "River Encounter",
+                                    "id": "GWP7j3",
+                                    "entries": [
+                                        "The full journey down the river takes 15 days. After {@dice 3d4} days the following encounter takes place:",
+                                        {
+                                            "type": "image",
+                                            "href": {
+                                                "type": "external",
+                                                "url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Locations/Prophecies/Maguuma Jungle/Ullen_River.webp"
+                                            },
+                                            "credit": "Captain DJ Uli"
+                                        },
+                                        {
+                                            "type": "entries",
+                                            "name": "UR1: Rushing Rapids",
+                                            "entries": [
+                                                "The boat enters an area of accelerating waters, the characters must keep it in check and steer it around the rocks.",
+                                                {
+                                                    "type": "list",
+                                                    "items": [
+                                                        "{@b Rushing.} The current speed is 30 feet per round.",
+                                                        "{@b Rocks.} Hitting any of the rocks in the water deals damage to the boat. For every 5 feet of movement the boat has it takes {@damage 1d10} bludgeoning damage.",
+                                                        "{@b Hard to Navigate.} Steering and Rowing now always require their associated skill check to be successful."
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "entries",
+                                            "name": "UR2: Shambling Vines",
+                                            "entries": [
+                                                "Three {@creature Shambling Mound|XMM|Shambling Mounds} have setup a net of tangled vines above the rapids, the characters must destroy the vines before their boat becomes tangled.",
+                                                {
+                                                    "type": "list",
+                                                    "items": [
+                                                        "{@b Vines.} Stretching across the river a tangled vines. They have 150 {@variantrule Hit Points|XPHB}, an {@variantrule Armor Class|XPHB} of 13, a {@variantrule Damage Threshold|XPHB} of 5, {@variantrule Immunity|XPHB} to Psychic damage, and all conditions except {@condition Burning|GW}. They have {@variantrule Resistance|XPHB} to Piercing damage and {@variantrule Vulnerability|XPHB} to Fire and Slashing damage. If the boat hits them it takes {@damage 1d6} bludgeoning damage for every 5 feet of movement it has, and its movement is reduced to 0 until they are destroyed.",
+                                                        "{@b Shambling Mounds.} Once in range the boat, the {@creature Shambling Mound|XMM|Shambling Mounds} leap aboard and attempt to drive the boat into the vines, by destroying the helm and rudders."
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "entries",
+                                            "name": "UR3: Waterfall",
+                                            "entries": [
+                                                "The boat must navigate its first waterfall of the journey. Characters must brace themselves so they don't get thrown off and the parachute must be deployed at the correct time.",
+                                                {
+                                                    "type": "list",
+                                                    "items": [
+                                                        "{@b Clear the Cliff.} The boat needs enough speed to clear the cliff. If the boat has less then 30 feet, it scrapes the cliff taking {@damage 5d10} bludgeoning damage.",
+                                                        "{@b Brace Yourself.} Each character on the boat must succeed on a {@dc 15} Dexterity {@variantrule Saving Throw|XPHB}, or be thrown off, falling 100 feet into the water below.",
+                                                        "{@b Deploy Parachute.} One character must ready an {@variantrule Action|XPHB} to deploy the parachute at the right time. To determine the correct moment they must succeed on a {@dc 15} Wisdom ({@skill Survival}) check. If they fail they deploy the parachute to late, and the boat takes {@damage 3d10} bludgeoning damage from hitting the water too hard.",
+                                                        "{@b Unpleasant Surprise.} At the bottom of the waterfall, a lone {@creature White Mantle Savant|GWP} is scouting the area. Once the boat lands she throws some fire spells at it before disappearing into the underbrush, and warn her allies."
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "entries",
+                                            "name": "UR4: Phase Spider Colony",
+                                            "entries": [
+                                                "A colony of {@creature Phase Spider|XMM|Phase Spiders} have created a large invisible web across the river hoping to ensnare some prey.",
+                                                {
+                                                    "type": "list",
+                                                    "items": [
+                                                        "{@b Spider Web.} Spanning across a large portion of the river is an invisible spider web. It has 100 {@variantrule Hit Points|XPHB}, an {@variantrule Armor Class|XPHB} of 15, a {@variantrule Damage Threshold|XPHB} of 5, {@variantrule Immunity|XPHB} to Psychic and Poison damage, and all conditions except {@condition Burning|GW}. It has {@variantrule Resistance|XPHB} to Piercing damage and {@variantrule Vulnerability|XPHB} to Fire and Slashing damage. If the boat hits it, its movement is reduced to 0 until it is destroyed.",
+                                                        "{@b Phase Spiders.} Lurking on the Ethereal plane, and waiting for something to catch on their webbing are 7 {@creature Phase Spider|XMM|Phase Spiders}, who make their way onto the boat, before exiting the plane, and attacking the most vulnerable looking creature, aiming to abduct them into the forest and eat them."
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "entries",
+                                            "name": "UR5: White Mantle Ambush",
+                                            "entries": [
+                                                "A group of White Mantle soldiers have setup a blockade, hoping to catch any Shining Blade feeling the henge. If the {@creature White Mantle Savant|GWP} survived she is with them.",
+                                                {
+                                                    "type": "list",
+                                                    "items": [
+                                                        "{@b Blockade.} Blocking the river are to interlocked boats. Each has 150 {@variantrule Hit Points|XPHB}, an {@variantrule Armor Class|XPHB} of 15, a {@variantrule Damage Threshold|XPHB} of 10, {@variantrule Immunity|XPHB} to Psychic and Poison damage, and all conditions except {@condition Burning|GW}. They have {@variantrule Resistance|XPHB} to Piercing damage and {@variantrule Vulnerability|XPHB} to Fire damage. If the boat hits them, both take {@damage 1d10} bludgeoning damage for every 5 feet of movement it has, its movement is reduced to 0 until they are destroyed.",
+                                                        "{@b White Mantle.} The ambush consists of 1 each of {@creature White Mantle Parasite|GWP}, {@creature White Mantle Seeker|GWP}, {@creature White Mantle Abbot|GWP}, and {@creature White Mantle Adherent|GWP}.",
+                                                        "{@b A Rocky Backup.} The {@creature White Mantle Adherent|GWP} uses her first action to animate a {@creature Stone Golem|XMM} atop the rock pile behind the ambush. It fights until destroyed, and is ordered to try to crush boats by causing a rock slide, if the get past the White Mantle blockade."
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
                                 }
                             ]
                         }
@@ -1801,9 +1926,7 @@
                                 "type": "external",
                                 "url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Images/_Coastal__concept_art_1.jpg"
                             },
-                            "credit": "Daniel Dociu",
-                            "width": 1024,
-                            "height": 685
+                            "credit": "Daniel Dociu"
                         },
                         {
                             "type": "entries",

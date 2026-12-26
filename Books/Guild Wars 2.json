@@ -37772,7 +37772,7 @@
 			],
 			"prerequisite": [
 				{
-					"other": "Warrior wielding a Rifle"
+					"other": "Level 1+ Warrior wielding a Rifle"
 				}
 			],
 			"entries": [
@@ -37806,24 +37806,41 @@
 			"source": "GW2",
 			"page": "",
 			"featureType": [
-				"Weapon Skill"
+				"Weapon Skill",
+				"Warrior",
+				"Rifle"
 			],
 			"prerequisite": [
 				{
-					"other": "Requires Rifle"
+					"other": "Level 3+ Warrior wielding a Rifle"
 				}
 			],
 			"entries": [
-				"{@b Casting Time:} 2½",
-				"{@b Recharge:} 1",
-				"{@b Range:} ",
-				"{@b Target:} Foe/Area",
-				"{@b Duration:} ",
-				"{@b Properties:} Channel",
+				"{@b Casting Time:} {@variantrule Channel|GW2}: 10 {@variantrule Action Points|GW2|AP}",
+				"{@b Recharge:} {@recharge 1}",
+				"{@b Range:} 120 feet",
+				"{@b Target:} 1 creature",
+				"{@b Duration:} Instantaneous",
+				"{@b Properties:} {@variantrule Ammunition|GW2}: 2 - {@recharge 2}, Channel, {@variantrule Multiattack|XPHB}, {@variantrule Piercing|GW2}",
 				"{@b Description:} Fire a volley of shots at your foe.",
-				"{@b Effect:} ",
-				"{@b Scaling:} "
-			]
+				"{@b Effect:} For every 2 {@variantrule Action Points|GW2|AP} repeat the following effect: Choose one creature that you can see within range. Make a ranged weapon attacks against the target. On a hit, the target takes {@damage 1d6} + your Class Ability Modifier piercing damage.",
+				"{@b Scaling:} The damage increases when you reach levels 5 ({@damage 2d6}), 11 ({@damage 3d6}), and 17 ({@damage 4d6})."
+			],
+			"fluff": {
+				"entries": [
+					"{@link https://wiki.guildwars2.com/wiki/Volley}"
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/EmmargySurged/GuildWars/main/Assets/Spell_Icons/Guild Wars 2/Core/Volley.png"
+						},
+						"credit": "ArenaNet"
+					}
+				]
+			}
 		},
 		{
 			"name": "Explosive Shell",
@@ -48492,7 +48509,7 @@
 			"name": "Healing Pool",
 			"source": "GW2",
 			"entries": [
-				"Healing requires innate energy. You have a pool of healing power that replenishes when you finish a {@variantrule Long Rest|XPHB}. The pool has a number of healing points equal to 15 times this class's level. Once per {@variantrule Long Rest|XPHB}, when you finish a {@variantrule Short Rest|XPHB}, you can choose to regain healing points equal to 5 times this class's level. When you use a {@variantrule Skill|GW2} that restores {@variantrule Hit Points|XPHB}, you must expend healing points from your pool equal to the amount of {@variantrule Hit Points|XPHB} restored. If you don't have enough healing points in your pool to cover the total {@variantrule Hit Points|XPHB} restored, you can only restore a number of {@variantrule Hit Points|XPHB} equal to the remaining healing points in your pool, while the rest is instead applied as {@variantrule Temporary Hit Points|XPHB}, and your pool is reduced to 0. If you do not want to use your healing pool, or cannot, you can choose to apply the healing effect as {@variantrule Temporary Hit Points|XPHB} instead of restoring {@variantrule Hit Points|XPHB}."
+				"Healing requires innate energy. You have a pool of healing power that replenishes when you finish a {@variantrule Long Rest|XPHB}. The pool has a number of healing points equal to 15 times this class's level. Once per {@variantrule Long Rest|XPHB}, when you finish a {@variantrule Short Rest|XPHB}, you can choose to regain healing points equal to 5 times this class's level. When you use a {@variantrule Skill|GW2} that restores {@variantrule Hit Points|XPHB}, you must expend healing points from your pool equal to the amount of {@variantrule Hit Points|XPHB} restored. If you don't have enough healing points in your pool to cover the total {@variantrule Hit Points|XPHB} restored, you can only restore a number of {@variantrule Hit Points|XPHB} equal to the remaining healing points in your pool, while the rest is instead applied as {@variantrule Temporary Hit Points|XPHB}, and your pool is reduced to 0. If you do not want to use your healing pool, or cannot, you can choose to apply the healing effect as {@variantrule Temporary Hit Points|XPHB} instead of restoring {@variantrule Hit Points|XPHB}. {@variantrule Temporary Hit Points|XPHB} granted this way last until they are depleted, you roll initiative or exit combat, or 10 minutes have passed."
 			]
 		},
 		{

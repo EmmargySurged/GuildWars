@@ -565,6 +565,7 @@ if __name__ == "__main__":
         ]},
         {"name": "Druid", "source": "XPHB", "sub_classes": [
             {"name": "Circle of Dreams", "shortName": "Dreams", "source": "XGE"},
+            {"name": "Circle of Entropy", "shortName": "Entropy", "source": "grimhollowpg24"},
             {"name": "Circle of Land", "shortName": "Land", "source": "XPHB"},
             {"name": "Circle of Moon", "shortName": "Moon", "source": "XPHB"},
             {"name": "Circle of Sea", "shortName": "Sea", "source": "XPHB"},
